@@ -1,0 +1,8 @@
+# Dependencies found in the historical visualization scripts and portable entry point.
+# Versions are intentionally unpinned pending a validated clean-environment run.
+numpy
+pandas
+matplotlib
+geopandas
+# Legacy map script imports descartes; the portable entry point does not need it.
+descartes
