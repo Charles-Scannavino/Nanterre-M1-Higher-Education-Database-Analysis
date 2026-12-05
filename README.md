@@ -108,3 +108,7 @@ MySQL · SQL · Relational database design · Primary and foreign keys · Indexi
 ## Attribution
 
 This repository documents an academic project from 2024. Source data and assignment materials retain their respective attribution and applicable rights; no blanket license is asserted for third-party content. See the original data source linked above.
+
+## Architecture and portable reproduction
+
+See the [architecture and reproduction guide](docs/ARCHITECTURE.md), [Python dependencies](requirements.txt), [portable visualization CLI](scripts/visualize.py) and [read-only SQL diagnostics](sql/check_schema.sql). The final dump was inspected and contains no enrollment fact-table inserts; its full reconstruction is not validated. Historical files remain in place.
