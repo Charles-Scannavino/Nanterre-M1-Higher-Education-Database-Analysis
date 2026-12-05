@@ -1,0 +1,31 @@
+
+# System files
+.DS_Store
+._*
+Thumbs.db
+__MACOSX/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+~$*
+
+# Archives and unrelated projects
+*.zip
+*.pages
+*.numbers
+Ancien_Projet/
+PHOTO-*
+
